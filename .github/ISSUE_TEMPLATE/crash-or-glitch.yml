@@ -62,7 +62,6 @@ body:
       label: Which site?
       options:
         - retroludic.games
-        - mattmacy.github.io/theseus
     validations:
       required: true
   - type: input
