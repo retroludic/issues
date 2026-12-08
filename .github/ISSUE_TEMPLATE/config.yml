@@ -3,6 +3,9 @@ contact_links:
   - name: "Private removal request: email rights@retroludic.games"
     url: https://github.com/mattmacy/retroludic#readme
     about: Rights holders who'd rather not post publicly can email rights@retroludic.games instead.
+  - name: "No GitHub account? Email bugs@retroludic.games"
+    url: https://github.com/mattmacy/retroludic#readme
+    about: Crash and glitch reports by email are welcome too.
   - name: Play the games
     url: https://retroludic.games/
     about: The site these issues are for.
