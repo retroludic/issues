@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private removal request (email)
+    url: mailto:rights@retroludic.games
+    about: Rights holders who'd rather not post publicly can email rights@retroludic.games.
+  - name: Play the games
+    url: https://retroludic.games/
+    about: The site these issues are for.

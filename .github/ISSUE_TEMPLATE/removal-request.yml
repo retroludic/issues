@@ -1,0 +1,75 @@
+name: Rights holder removal request
+description: You hold rights in a game on the site (or act for someone who does) and want it changed or removed.
+title: "[Removal]: "
+labels: ["removal request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We host only freely distributed demos and shareware, as funnels to buy the full games, and we'll respond promptly to any rights holder.
+        **This issue is public.** To make a request privately instead, email **rights@retroludic.games** with the same information.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game(s)
+      multiple: true
+      options:
+        - Duke Nukem 3D (shareware)
+        - StarCraft (demo)
+        - Deus Ex (demo)
+        - Thief Gold (demo)
+        - "Thief II: The Metal Age (demo)"
+        - "Halo: Combat Evolved Trial"
+        - Other (say below)
+    validations:
+      required: true
+  - type: input
+    id: holder
+    attributes:
+      label: Rights holder
+      description: The company or person who holds the rights.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: You are
+      options:
+        - The rights holder
+        - Authorized to act for the rights holder
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: The rights concerned
+      description: What you hold (for example the copyright in the game or its artwork, or a trademark), and the material on the site it applies to.
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: What you'd like us to do
+      options:
+        - Remove the game
+        - Remove or replace specific material (say below)
+        - Change how the game is credited or linked
+        - Other (say below)
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+  - type: input
+    id: contact
+    attributes:
+      label: How to reach you
+      description: A business email or page for follow-up. Remember this issue is public; use the email above if you'd rather not post it.
+  - type: checkboxes
+    id: faith
+    attributes:
+      label: Statement
+      options:
+        - label: The information in this request is accurate, and I am the rights holder or authorized to act for them.
+          required: true

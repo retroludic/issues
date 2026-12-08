@@ -1,0 +1,88 @@
+name: Game crash or glitch
+description: A game stopped, froze, or did something wrong (graphics, sound, controls, loading, saves).
+title: "[Game]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! These games are 1990s PC programs translated to WebAssembly, so bugs here are ours, not the original developers'.
+        **This issue is public:** don't include personal information.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Duke Nukem 3D (shareware)
+        - StarCraft (demo)
+        - Deus Ex (demo)
+        - Thief Gold (demo)
+        - "Thief II: The Metal Age (demo)"
+        - "Halo: Combat Evolved Trial"
+        - Other / the site itself
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - '"The game stopped unexpectedly" screen'
+        - The page or tab crashed or reloaded by itself
+        - Froze or stopped responding
+        - Graphics glitch (black, missing or wrong pictures)
+        - Sound problem
+        - Controls (keyboard, mouse, touch, gamepad)
+        - Loading or download problem
+        - Saves lost or not loading
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what were you doing?
+      description: The level, the menu or action, and what you expected instead.
+      placeholder: "On Liberty Island, after talking to Paul, the screen went black when I opened the inventory."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details from the error screen
+      description: If you saw "The game stopped unexpectedly", open its **Details** and paste the text here.
+      render: shell
+  - type: input
+    id: report
+    attributes:
+      label: Crash report ID (if the page gave you one)
+  - type: dropdown
+    id: site
+    attributes:
+      label: Which site?
+      options:
+        - retroludic.games
+        - mattmacy.github.io/theseus
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device
+      placeholder: "Safari on iPad Air (iPadOS 18), or Chrome 131 on Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again if you reload and repeat it?
+      options:
+        - "Yes, every time"
+        - Sometimes
+        - "No, only once"
+        - Haven't tried
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshot or video (optional)
+      description: Drag files here.
